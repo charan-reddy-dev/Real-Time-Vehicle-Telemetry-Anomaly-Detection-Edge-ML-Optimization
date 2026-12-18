@@ -621,3 +621,7 @@ See [.env.example](.env.example). No secrets are required.
 - Executor-side stateful scoring (`transformWithStateInPandas`), and Treelite or quantized models for
   microcontroller-class edge targets.
 - Model registry and versioned artifacts (for example MLflow), plus drift monitoring on streaming metrics.
+
+## License
+
+[MIT](LICENSE) © 2026 B. Charan Kumar Reddy
