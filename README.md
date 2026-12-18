@@ -1,7 +1,8 @@
 # Real-Time Vehicle Telemetry Anomaly Detection & Edge ML Optimization
 
-[![CI](https://github.com/Charanloyal/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/Charanloyal/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization/actions/workflows/ci.yml)
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Charanloyal/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization)
+[![CI](https://github.com/charan-reddy-dev/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/charan-reddy-dev/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/charan-reddy-dev/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization)
 
 End-to-end portfolio project. It generates vehicle telemetry with single-event and gradual faults, and trains
 per-event ("point") and per-vehicle-history ("window") anomaly detectors with scikit-learn and XGBoost. It
@@ -159,7 +160,7 @@ Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization/
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/Charanloyal/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization.git
+git clone https://github.com/charan-reddy-dev/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization.git
 cd Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # if blocked: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
@@ -174,7 +175,7 @@ pip install -r requirements-spark.txt
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/Charanloyal/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization.git
+git clone https://github.com/charan-reddy-dev/Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization.git
 cd Real-Time-Vehicle-Telemetry-Anomaly-Detection-Edge-ML-Optimization
 python3 -m venv .venv && source .venv/bin/activate
 pip install --upgrade pip
